@@ -1,0 +1,66 @@
+[20:31:54] ▶ Ejecutando: Abrir YouTube y reproducir música
+[20:31:54] ✓ Completado: Abrir YouTube y reproducir música
+[20:37:53] ▶ Ejecutando: Reproducir música en YouTube
+[20:37:53] ✓ Completado: Reproducir música en YouTube
+[20:38:29] ▶ Ejecutando: Buscar temperatura en Lima
+[20:38:29] ✓ Completado: Buscar temperatura en Lima
+[20:40:14] ▶ Ejecutando: reproducir un archivo de audio o video
+[20:40:19] ✓ Completado: reproducir un archivo de audio o video
+[20:44:07] ▶ Ejecutando: Reproducir música de bebé
+[20:44:07] ✓ Completado: Reproducir música de bebé
+[20:46:28] ▶ Ejecutando: Reproducir música en YouTube
+[20:46:28] ✓ Completado: Reproducir música en YouTube
+[20:51:56] ▶ Ejecutando: Reproducir música en YouTube
+[20:51:56] ✓ Completado: Reproducir música en YouTube
+[20:52:24] ▶ Ejecutando: Reproducir la primera canción en YouTube
+[20:52:24] ✓ Completado: Reproducir la primera canción en YouTube
+[20:55:14] ▶ Ejecutando: Reproducir música en YouTube
+[20:55:14] ✓ Completado: Reproducir música en YouTube
+[20:57:58] ▶ Ejecutando: Reproducir música en YouTube
+[20:57:58] ✓ Completado: Reproducir música en YouTube
+[20:59:08] ▶ Ejecutando: Buscar clima en Lima en Google
+[20:59:08] ✓ Completado: Buscar clima en Lima en Google
+[21:01:30] ▶ Ejecutando: buscar
+[21:01:30] ✓ Completado: buscar
+[21:01:54] ▶ Ejecutando: reproducir musica
+[21:01:54] ✗ Error: closing parenthesis ']' does not match opening parenthesis '(' (<string>, line 1)
+[21:02:51] ▶ Ejecutando: abrir whatsapp
+[21:02:51] ✓ Completado: abrir whatsapp
+[21:07:41] ▶ Ejecutando: abrir sql server
+[21:07:41] ✓ Completado: abrir sql server
+[21:08:11] ▶ Ejecutando: reproducir musica
+[21:08:11] ✓ Completado: reproducir musica
+[21:11:45] ▶ Ejecutando: reproducir musica
+[21:11:46] ✓ Completado: reproducir musica
+[21:12:24] ▶ Ejecutando: abrir whatsapp
+[21:12:24] ✓ Completado: abrir whatsapp
+[21:15:21] ▶ Ejecutando: reproducir musica
+[21:15:22] ✓ Completado: reproducir musica
+[21:18:07] ▶ Ejecutando: reproducir musica
+[21:18:07] ✓ Completado: reproducir musica
+[21:19:26] ▶ Ejecutando: abrir whatsapp
+[21:19:26] ✓ Completado: abrir whatsapp
+[18:08:12] ▶ Ejecutando: buscar clima
+[18:08:12] ✓ Completado: buscar clima
+[18:19:08] ▶ Ejecutando: abrir word
+[18:19:08] ✗ Error: [WinError 2] El sistema no puede encontrar el archivo especificado
+[18:21:43] ▶ Ejecutando: abrir word
+[18:21:43] ✓ Completado: abrir word
+[20:01:17] ▶ Ejecutando: generar word
+[20:01:18] ✗ Error: No module named 'docx'
+[20:07:09] ▶ Ejecutando: generar word
+[20:07:13] ✓ Completado: generar word
+[20:38:28] ▶ Ejecutando: generar word
+[20:38:32] ✓ Completado: generar word
+[20:39:02] ▶ Ejecutando: abrir word
+[20:39:02] ✗ Error: [WinError 2] El sistema no puede encontrar el archivo especificado
+[20:39:36] ▶ Ejecutando: abrir word
+[20:39:36] ✗ Error: [WinError 2] El sistema no puede encontrar el archivo especificado
+[20:42:23] ▶ Ejecutando: abrir word
+[20:42:23] ✓ Completado: abrir word
+[20:43:04] ▶ Ejecutando: reproducir musica en youtube
+[20:43:04] ✗ Error: No module named 'selenium'
+[20:45:12] ▶ Ejecutando: reproducir música
+[20:45:14] ✓ Completado: reproducir música
+[20:46:06] ▶ Ejecutando: reproducir mi reina
+[20:46:06] ✓ Completado: reproducir mi reina

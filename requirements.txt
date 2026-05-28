@@ -1,0 +1,7 @@
+anthropic
+groq
+SpeechRecognition
+pyttsx3
+pyautogui
+pyaudio
+numpy
